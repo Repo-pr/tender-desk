@@ -1,0 +1,786 @@
+[
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700000_2",
+    "ref": "2026_JHKD_700000_2",
+    "kind": "reg_fail",
+    "organisation": "Central Coalfields Limited",
+    "client_type": "psu",
+    "tender_value_inr": 22000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "Class-I required, bidder holds Class-II",
+    "exception_classes": [],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700001_4",
+    "ref": "2026_JHKD_700001_4",
+    "kind": "cert_fail",
+    "organisation": "Steel Authority of India Ltd, Bokaro",
+    "client_type": "psu",
+    "tender_value_inr": 95000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "ISO 14001 not held",
+    "exception_classes": [],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700002_3",
+    "ref": "2026_JHKD_700002_3",
+    "kind": "turnover_fail",
+    "organisation": "Jharkhand Urban Infrastructure Development Company",
+    "client_type": "state",
+    "tender_value_inr": 95000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "turnover well below the floor",
+    "exception_classes": [],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700003_3",
+    "ref": "2026_JHKD_700003_3",
+    "kind": "similar",
+    "organisation": "Jharkhand Urban Infrastructure Development Company",
+    "client_type": "state",
+    "tender_value_inr": 14500000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700004_4",
+    "ref": "2026_JHKD_700004_4",
+    "kind": "turnover_near",
+    "organisation": "Dhanbad Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 14500000,
+    "expected": "NEEDS_HUMAN",
+    "why": "turnover just under the floor",
+    "exception_classes": [
+      "THRESHOLD_BOUNDARY"
+    ],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700005_2",
+    "ref": "2026_JHKD_700005_2",
+    "kind": "similar",
+    "organisation": "Central Coalfields Limited",
+    "client_type": "psu",
+    "tender_value_inr": 8000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700006_2",
+    "ref": "2026_JHKD_700006_2",
+    "kind": "turnover_near",
+    "organisation": "Jharkhand State PWD",
+    "client_type": "state",
+    "tender_value_inr": 8000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "turnover just under the floor",
+    "exception_classes": [
+      "THRESHOLD_BOUNDARY"
+    ],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700007_2",
+    "ref": "2026_JHKD_700007_2",
+    "kind": "clean",
+    "organisation": "National Highways Authority of India, Ranchi PIU",
+    "client_type": "central",
+    "tender_value_inr": 22000000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700008_2",
+    "ref": "2026_JHKD_700008_2",
+    "kind": "similar",
+    "organisation": "Dhanbad Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 95000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700009_3",
+    "ref": "2026_JHKD_700009_3",
+    "kind": "similar",
+    "organisation": "National Highways Authority of India, Ranchi PIU",
+    "client_type": "central",
+    "tender_value_inr": 31000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700010_2",
+    "ref": "2026_JHKD_700010_2",
+    "kind": "reg_fail",
+    "organisation": "Drinking Water and Sanitation Department, Jharkhand",
+    "client_type": "state",
+    "tender_value_inr": 48000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "Class-I required, bidder holds Class-II",
+    "exception_classes": [],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700011_4",
+    "ref": "2026_JHKD_700011_4",
+    "kind": "annexure",
+    "organisation": "Jamshedpur Notified Area Committee",
+    "client_type": "municipal",
+    "tender_value_inr": 31000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "defers to an annexure not provided",
+    "exception_classes": [
+      "UNPARSEABLE_CRITERION"
+    ],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700012_1",
+    "ref": "2026_JHKD_700012_1",
+    "kind": "clean",
+    "organisation": "National Highways Authority of India, Ranchi PIU",
+    "client_type": "central",
+    "tender_value_inr": 22000000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700013_4",
+    "ref": "2026_JHKD_700013_4",
+    "kind": "clean",
+    "organisation": "Central Coalfields Limited",
+    "client_type": "psu",
+    "tender_value_inr": 95000000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700014_1",
+    "ref": "2026_JHKD_700014_1",
+    "kind": "conflict",
+    "organisation": "Central Coalfields Limited",
+    "client_type": "psu",
+    "tender_value_inr": 8000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "clauses 1 and 5 contradict each other",
+    "exception_classes": [
+      "CONFLICTING_CRITERIA"
+    ],
+    "batch": 1
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700015_1",
+    "ref": "2026_JHKD_700015_1",
+    "kind": "similar",
+    "organisation": "Drinking Water and Sanitation Department, Jharkhand",
+    "client_type": "state",
+    "tender_value_inr": 48000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700016_2",
+    "ref": "2026_JHKD_700016_2",
+    "kind": "clean",
+    "organisation": "Jharkhand State PWD",
+    "client_type": "state",
+    "tender_value_inr": 31000000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700017_1",
+    "ref": "2026_JHKD_700017_1",
+    "kind": "reg_fail",
+    "organisation": "Jharkhand State PWD",
+    "client_type": "state",
+    "tender_value_inr": 95000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "Class-I required, bidder holds Class-II",
+    "exception_classes": [],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700018_4",
+    "ref": "2026_JHKD_700018_4",
+    "kind": "clean",
+    "organisation": "Jamshedpur Notified Area Committee",
+    "client_type": "municipal",
+    "tender_value_inr": 14500000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700019_2",
+    "ref": "2026_JHKD_700019_2",
+    "kind": "annexure",
+    "organisation": "National Highways Authority of India, Ranchi PIU",
+    "client_type": "central",
+    "tender_value_inr": 22000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "defers to an annexure not provided",
+    "exception_classes": [
+      "UNPARSEABLE_CRITERION"
+    ],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700020_2",
+    "ref": "2026_JHKD_700020_2",
+    "kind": "cert_fail",
+    "organisation": "Steel Authority of India Ltd, Bokaro",
+    "client_type": "psu",
+    "tender_value_inr": 48000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "ISO 14001 not held",
+    "exception_classes": [],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700021_3",
+    "ref": "2026_JHKD_700021_3",
+    "kind": "reg_fail",
+    "organisation": "Jharkhand State PWD",
+    "client_type": "state",
+    "tender_value_inr": 14500000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "Class-I required, bidder holds Class-II",
+    "exception_classes": [],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700022_3",
+    "ref": "2026_JHKD_700022_3",
+    "kind": "turnover_fail",
+    "organisation": "Jharkhand Urban Infrastructure Development Company",
+    "client_type": "state",
+    "tender_value_inr": 62000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "turnover well below the floor",
+    "exception_classes": [],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700023_2",
+    "ref": "2026_JHKD_700023_2",
+    "kind": "similar",
+    "organisation": "Jharkhand State PWD",
+    "client_type": "state",
+    "tender_value_inr": 8000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700024_3",
+    "ref": "2026_JHKD_700024_3",
+    "kind": "similar",
+    "organisation": "Jamshedpur Notified Area Committee",
+    "client_type": "municipal",
+    "tender_value_inr": 8000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700025_2",
+    "ref": "2026_JHKD_700025_2",
+    "kind": "turnover_near",
+    "organisation": "National Highways Authority of India, Ranchi PIU",
+    "client_type": "central",
+    "tender_value_inr": 8000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "turnover just under the floor",
+    "exception_classes": [
+      "THRESHOLD_BOUNDARY"
+    ],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700026_3",
+    "ref": "2026_JHKD_700026_3",
+    "kind": "turnover_near",
+    "organisation": "Jamshedpur Notified Area Committee",
+    "client_type": "municipal",
+    "tender_value_inr": 95000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "turnover just under the floor",
+    "exception_classes": [
+      "THRESHOLD_BOUNDARY"
+    ],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700027_2",
+    "ref": "2026_JHKD_700027_2",
+    "kind": "similar",
+    "organisation": "Jharkhand Urban Infrastructure Development Company",
+    "client_type": "state",
+    "tender_value_inr": 95000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700028_1",
+    "ref": "2026_JHKD_700028_1",
+    "kind": "conflict",
+    "organisation": "Steel Authority of India Ltd, Bokaro",
+    "client_type": "psu",
+    "tender_value_inr": 14500000,
+    "expected": "NEEDS_HUMAN",
+    "why": "clauses 1 and 5 contradict each other",
+    "exception_classes": [
+      "CONFLICTING_CRITERIA"
+    ],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700029_2",
+    "ref": "2026_JHKD_700029_2",
+    "kind": "clean",
+    "organisation": "Dhanbad Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 14500000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 2
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700030_4",
+    "ref": "2026_JHKD_700030_4",
+    "kind": "similar",
+    "organisation": "Dhanbad Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 48000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700031_1",
+    "ref": "2026_JHKD_700031_1",
+    "kind": "reg_fail",
+    "organisation": "Jharkhand Urban Infrastructure Development Company",
+    "client_type": "state",
+    "tender_value_inr": 48000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "Class-I required, bidder holds Class-II",
+    "exception_classes": [],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700032_1",
+    "ref": "2026_JHKD_700032_1",
+    "kind": "clean",
+    "organisation": "Central Coalfields Limited",
+    "client_type": "psu",
+    "tender_value_inr": 14500000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700033_1",
+    "ref": "2026_JHKD_700033_1",
+    "kind": "turnover_near",
+    "organisation": "Ranchi Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 8000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "turnover just under the floor",
+    "exception_classes": [
+      "THRESHOLD_BOUNDARY"
+    ],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700034_2",
+    "ref": "2026_JHKD_700034_2",
+    "kind": "clean",
+    "organisation": "National Highways Authority of India, Ranchi PIU",
+    "client_type": "central",
+    "tender_value_inr": 22000000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700035_4",
+    "ref": "2026_JHKD_700035_4",
+    "kind": "clean",
+    "organisation": "Jamshedpur Notified Area Committee",
+    "client_type": "municipal",
+    "tender_value_inr": 8000000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700036_2",
+    "ref": "2026_JHKD_700036_2",
+    "kind": "turnover_near",
+    "organisation": "Dhanbad Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 48000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "turnover just under the floor",
+    "exception_classes": [
+      "THRESHOLD_BOUNDARY"
+    ],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700037_4",
+    "ref": "2026_JHKD_700037_4",
+    "kind": "annexure",
+    "organisation": "Ranchi Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 31000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "defers to an annexure not provided",
+    "exception_classes": [
+      "UNPARSEABLE_CRITERION"
+    ],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700038_4",
+    "ref": "2026_JHKD_700038_4",
+    "kind": "similar",
+    "organisation": "Jamshedpur Notified Area Committee",
+    "client_type": "municipal",
+    "tender_value_inr": 8000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700039_2",
+    "ref": "2026_JHKD_700039_2",
+    "kind": "cert_fail",
+    "organisation": "Jharkhand State PWD",
+    "client_type": "state",
+    "tender_value_inr": 8000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "ISO 14001 not held",
+    "exception_classes": [],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700040_4",
+    "ref": "2026_JHKD_700040_4",
+    "kind": "reg_fail",
+    "organisation": "Dhanbad Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 48000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "Class-I required, bidder holds Class-II",
+    "exception_classes": [],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700041_3",
+    "ref": "2026_JHKD_700041_3",
+    "kind": "similar",
+    "organisation": "Jharkhand State PWD",
+    "client_type": "state",
+    "tender_value_inr": 48000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700042_2",
+    "ref": "2026_JHKD_700042_2",
+    "kind": "turnover_fail",
+    "organisation": "Ranchi Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 48000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "turnover well below the floor",
+    "exception_classes": [],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700043_1",
+    "ref": "2026_JHKD_700043_1",
+    "kind": "conflict",
+    "organisation": "Steel Authority of India Ltd, Bokaro",
+    "client_type": "psu",
+    "tender_value_inr": 48000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "clauses 1 and 5 contradict each other",
+    "exception_classes": [
+      "CONFLICTING_CRITERIA"
+    ],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700044_2",
+    "ref": "2026_JHKD_700044_2",
+    "kind": "similar",
+    "organisation": "Dhanbad Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 14500000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 3
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700045_3",
+    "ref": "2026_JHKD_700045_3",
+    "kind": "clean",
+    "organisation": "Jamshedpur Notified Area Committee",
+    "client_type": "municipal",
+    "tender_value_inr": 95000000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700046_4",
+    "ref": "2026_JHKD_700046_4",
+    "kind": "similar",
+    "organisation": "Dhanbad Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 62000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700047_1",
+    "ref": "2026_JHKD_700047_1",
+    "kind": "annexure",
+    "organisation": "Ranchi Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 95000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "defers to an annexure not provided",
+    "exception_classes": [
+      "UNPARSEABLE_CRITERION"
+    ],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700048_1",
+    "ref": "2026_JHKD_700048_1",
+    "kind": "turnover_near",
+    "organisation": "Dhanbad Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 8000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "turnover just under the floor",
+    "exception_classes": [
+      "THRESHOLD_BOUNDARY"
+    ],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700049_2",
+    "ref": "2026_JHKD_700049_2",
+    "kind": "turnover_near",
+    "organisation": "Drinking Water and Sanitation Department, Jharkhand",
+    "client_type": "state",
+    "tender_value_inr": 14500000,
+    "expected": "NEEDS_HUMAN",
+    "why": "turnover just under the floor",
+    "exception_classes": [
+      "THRESHOLD_BOUNDARY"
+    ],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700050_1",
+    "ref": "2026_JHKD_700050_1",
+    "kind": "similar",
+    "organisation": "Jharkhand State PWD",
+    "client_type": "state",
+    "tender_value_inr": 31000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700051_1",
+    "ref": "2026_JHKD_700051_1",
+    "kind": "turnover_fail",
+    "organisation": "National Highways Authority of India, Ranchi PIU",
+    "client_type": "central",
+    "tender_value_inr": 95000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "turnover well below the floor",
+    "exception_classes": [],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700052_4",
+    "ref": "2026_JHKD_700052_4",
+    "kind": "conflict",
+    "organisation": "Central Coalfields Limited",
+    "client_type": "psu",
+    "tender_value_inr": 62000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "clauses 1 and 5 contradict each other",
+    "exception_classes": [
+      "CONFLICTING_CRITERIA"
+    ],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700053_4",
+    "ref": "2026_JHKD_700053_4",
+    "kind": "similar",
+    "organisation": "Ranchi Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 62000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700054_2",
+    "ref": "2026_JHKD_700054_2",
+    "kind": "clean",
+    "organisation": "Ranchi Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 14500000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700055_2",
+    "ref": "2026_JHKD_700055_2",
+    "kind": "similar",
+    "organisation": "National Highways Authority of India, Ranchi PIU",
+    "client_type": "central",
+    "tender_value_inr": 95000000,
+    "expected": "NEEDS_HUMAN",
+    "why": "similarity is a judgment call",
+    "exception_classes": [
+      "AMBIGUOUS_SIMILARITY"
+    ],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700056_3",
+    "ref": "2026_JHKD_700056_3",
+    "kind": "reg_fail",
+    "organisation": "Jamshedpur Notified Area Committee",
+    "client_type": "municipal",
+    "tender_value_inr": 62000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "Class-I required, bidder holds Class-II",
+    "exception_classes": [],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700057_3",
+    "ref": "2026_JHKD_700057_3",
+    "kind": "reg_fail",
+    "organisation": "Ranchi Municipal Corporation",
+    "client_type": "municipal",
+    "tender_value_inr": 8000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "Class-I required, bidder holds Class-II",
+    "exception_classes": [],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700058_2",
+    "ref": "2026_JHKD_700058_2",
+    "kind": "cert_fail",
+    "organisation": "National Highways Authority of India, Ranchi PIU",
+    "client_type": "central",
+    "tender_value_inr": 31000000,
+    "expected": "NOT_ELIGIBLE",
+    "why": "ISO 14001 not held",
+    "exception_classes": [],
+    "batch": 4
+  },
+  {
+    "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700059_1",
+    "ref": "2026_JHKD_700059_1",
+    "kind": "clean",
+    "organisation": "Jamshedpur Notified Area Committee",
+    "client_type": "municipal",
+    "tender_value_inr": 22000000,
+    "expected": "ELIGIBLE",
+    "why": "all criteria met on the facts",
+    "exception_classes": [],
+    "batch": 4
+  }
+]

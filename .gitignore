@@ -1,0 +1,30 @@
+# secrets — your API keys. never commit.
+.env
+.env.*
+
+# python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# virtual environments
+.venv/
+venv/
+
+# runtime ledgers from console sessions
+ledger.json
+ledger*.json
+answers.json
+results.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# the synthetic corpus pages + manifest ARE committed so the repo is
+# reproducible — only large external downloads would be excluded here

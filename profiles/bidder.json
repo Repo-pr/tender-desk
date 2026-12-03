@@ -1,0 +1,89 @@
+{
+  "_note": "Synthetic bidder. Not a real company. Invented so the public repo carries no real company's financials, and shaped so the edge cases the system has to handle occur naturally.",
+  "profile_version": "2026-11-23",
+
+  "legal_name": "Saptak Infra Works Pvt Ltd",
+  "trade": "civil works",
+  "registered_office": "Ranchi, Jharkhand",
+
+  "registration": {
+    "class": "Class-II",
+    "registered_since": "2016-07-01",
+    "categories": ["roads", "drainage", "water supply", "minor bridges"],
+    "_edge_case": "Class-II means any Class-I tender is a clean NOT_ELIGIBLE. Good control case."
+  },
+
+  "annual_turnover_inr": {
+    "FY2024": 41200000,
+    "FY2025": 48700000,
+    "FY2026": 52300000,
+    "_edge_case": "Three-year average is 4.74 Cr. A 5 Cr floor is a near miss, which is exactly the THRESHOLD_BOUNDARY class."
+  },
+
+  "net_worth_inr": 18500000,
+
+  "past_work": [
+    {
+      "id": "W-001",
+      "title": "Stormwater drain construction, Ward 14, Ranchi Municipal Corporation",
+      "client_type": "municipal",
+      "value_inr": 23400000,
+      "completed_on": "2024-03-18",
+      "category_tags": ["drainage", "stormwater"],
+      "_edge_case": "The AMBIGUOUS_SIMILARITY workhorse. Is this 'similar work' for a sewerage tender? For a culvert tender? A human has to say."
+    },
+    {
+      "id": "W-002",
+      "title": "Bitumen road resurfacing, 4.2 km, Jharkhand PWD",
+      "client_type": "state",
+      "value_inr": 31800000,
+      "completed_on": "2025-01-09",
+      "category_tags": ["roads", "resurfacing"]
+    },
+    {
+      "id": "W-003",
+      "title": "Rural water supply pipeline, 11 km, Khunti district",
+      "client_type": "state",
+      "value_inr": 18900000,
+      "completed_on": "2023-11-27",
+      "category_tags": ["water supply", "pipeline"],
+      "_edge_case": "Completed over 3 years before many 2027 tenders close. Watch for 'work completed in the last 3 years' clauses."
+    },
+    {
+      "id": "W-004",
+      "title": "Box culvert, 2 spans, NH-33 service road",
+      "client_type": "psu",
+      "value_inr": 9600000,
+      "completed_on": "2025-08-14",
+      "category_tags": ["minor bridges", "culvert"],
+      "_edge_case": "Only PSU work on the books. Any rule learned from municipal cases must not silently cover this — that is what the scope guard is for."
+    },
+    {
+      "id": "W-005",
+      "title": "Sewerage line rehabilitation, Hatia zone",
+      "client_type": "municipal",
+      "value_inr": 14200000,
+      "completed_on": "2026-02-02",
+      "category_tags": ["drainage", "sewerage"]
+    }
+  ],
+
+  "certifications": ["ISO 9001:2015"],
+  "_missing_on_purpose": "No ISO 14001 and no OHSAS 18001. Tenders requiring either are a clean reject, which the clear-cut control cases need.",
+
+  "blacklisted": false,
+  "debarment_check": {
+    "source": "https://eprocure.gov.in — Debarment List",
+    "_note": "Checked live per run, never cached into this file. A stale debarment status is the kind of wrong answer the system exists to prevent."
+  },
+
+  "largest_single_work_inr": 31800000,
+  "_edge_case_summary": [
+    "Class-II registration                 -> clean rejects on Class-I tenders",
+    "4.74 Cr average turnover              -> near-miss cases around a 5 Cr floor",
+    "drainage / stormwater / sewerage      -> genuine similarity judgment calls",
+    "one PSU job among four municipal      -> scope-guard cases",
+    "W-003 completed Nov 2023              -> recency-window cases",
+    "no ISO 14001                          -> clean rejects on environmental clauses"
+  ]
+}

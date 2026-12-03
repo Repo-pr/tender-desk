@@ -1,0 +1,28 @@
+# Render deployment.
+#
+# Nothing to install: the whole project is standard library. Render's Python
+# runtime needs a build command, so this one just proves the tests pass
+# before anything goes live.
+#
+# Set GEMINI_API_KEY (and optionally OLOSTEP_API_KEY and GEMINI_MODEL) in the
+# Render dashboard — never in this file.
+#
+# The corpus is committed, so the deployed console has its notices on disk
+# and never calls out to a portal.
+
+services:
+  - type: web
+    name: tender-desk
+    runtime: python
+    plan: free
+    buildCommand: python -m unittest discover -s tests -t .
+    startCommand: python -m console --host 0.0.0.0
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: OLOSTEP_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash-lite,gemini-3.5-flash,gemini-2.5-flash,gemini-flash-latest

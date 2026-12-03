@@ -1,0 +1,546 @@
+{
+  "written_at": "2026-12-02T19:11:17+00:00",
+  "count": 60,
+  "entries": [
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700000_2",
+      "key": "92b389f86ae09410",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "9d7bdc8bf1a8e02892c423e20732ad92bedb98188f1472fafe0613580f19f520",
+      "bytes": 1865,
+      "status_code": 200,
+      "title": "Bitumen Road Resurfacing \u2014 Central Coalfields Limited"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700001_4",
+      "key": "3f33dd6ec3cbb828",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "bedf9735884a43deb387013faa8c9a323aee8a784c31644d36c1a0419c0af8f8",
+      "bytes": 1886,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Steel Authority of India Ltd, Bokaro"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700002_3",
+      "key": "5bcfdbc5ddf8c3dc",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "5658f7c0fcb38f19bcdcb8c9ab442cfcf6518cd1df124a2605671e8c753d799a",
+      "bytes": 1891,
+      "status_code": 200,
+      "title": "Box Culvert Construction \u2014 Jharkhand Urban Infrastructure Development Company"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700003_3",
+      "key": "b561fe879732e153",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "68e2b95eadfc142883bf3f13c66e39beee1391dce5fb6fddf96ed66f0d034ad0",
+      "bytes": 1907,
+      "status_code": 200,
+      "title": "Sewerage Line Rehabilitation \u2014 Jharkhand Urban Infrastructure Development Company"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700004_4",
+      "key": "99ee3b6a58c752de",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "109ac602cf6c01c2068f19273e79a399c4df3bbb39485a70051a61998daf54be",
+      "bytes": 1874,
+      "status_code": 200,
+      "title": "Sewerage Line Rehabilitation \u2014 Dhanbad Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700005_2",
+      "key": "22d061aa553e1ede",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "fddb19657c70fc5b4ba31b42c7d5cf91563e6a4eb141053a4e844067764a6041",
+      "bytes": 1878,
+      "status_code": 200,
+      "title": "Box Culvert Construction \u2014 Central Coalfields Limited"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700006_2",
+      "key": "f6fb4e309357f509",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "f37e78d8b9105c645a242fbaa2aefe672ee81bd1fb34d3cace01b6044546b5d9",
+      "bytes": 1868,
+      "status_code": 200,
+      "title": "Sewerage Line Rehabilitation \u2014 Jharkhand State PWD"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700007_2",
+      "key": "5927a3048e7984d4",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "68abf1c5e284d317dc5f49f1c8e2b17cfca905731ebc4ffaf48bddb896cd68a7",
+      "bytes": 1903,
+      "status_code": 200,
+      "title": "Overhead Water Tank Construction \u2014 National Highways Authority of India, Ranchi PIU"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700008_2",
+      "key": "d8a81fdc598cd046",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "10022db9bf42e2c8aece26059fafda8a342d218a992f47d0a6f745d1049ebb07",
+      "bytes": 1870,
+      "status_code": 200,
+      "title": "Internal Colony Roads \u2014 Dhanbad Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700009_3",
+      "key": "d5b5d3869880f118",
+      "retrieved_at": "2026-12-02T19:11:16+00:00",
+      "content_sha256": "a5dd870f2665acb65bbe691fddd5fa2a4b4ee80aacb444c4526ad19dd42d1376",
+      "bytes": 1892,
+      "status_code": 200,
+      "title": "Box Culvert Construction \u2014 National Highways Authority of India, Ranchi PIU"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700010_2",
+      "key": "1b12aa936abe6ae8",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "ba113ebddbb72f4e2e3358dcc3e953d4034de063f3a57963eac29b26441b1b70",
+      "bytes": 1899,
+      "status_code": 200,
+      "title": "Sewerage Line Rehabilitation \u2014 Drinking Water and Sanitation Department, Jharkhand"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700011_4",
+      "key": "f9645887b6b53245",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "770259ad45fa0ba441d83c8b287b299341eebf8583ca6f653b5d8a90bba8ab28",
+      "bytes": 1904,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Jamshedpur Notified Area Committee"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700012_1",
+      "key": "1ece3ed81fbc38f7",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "274e674838ad057863e656b8aa135ae45508f69bc3e2b26832234c37f96ff936",
+      "bytes": 1911,
+      "status_code": 200,
+      "title": "Roadside Storm Drain With Kerb Channel \u2014 National Highways Authority of India, Ranchi PIU"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700013_4",
+      "key": "49b3646b70e8e316",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "6ed427c23a464d2014017e63a74c2014cdd61550d75330cbc8e7a635dc18b5bb",
+      "bytes": 1874,
+      "status_code": 200,
+      "title": "Sewerage Line Rehabilitation \u2014 Central Coalfields Limited"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700014_1",
+      "key": "bef842db978dd3a1",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "d2f29ca92c9241b1a9c73f7ce3a84ff2be388c73fd162233d304f061932f3683",
+      "bytes": 1929,
+      "status_code": 200,
+      "title": "Internal Colony Roads \u2014 Central Coalfields Limited"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700015_1",
+      "key": "c7a525b112e1c66b",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "3834f3a255fc046171d438d3f2cec5c4144d205a2f4232744393ebf14b4f08c6",
+      "bytes": 1901,
+      "status_code": 200,
+      "title": "Internal Colony Roads \u2014 Drinking Water and Sanitation Department, Jharkhand"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700016_2",
+      "key": "15ada92b2cc0f2b9",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "360fe392c978fc73a4acf5f895bea43bd81532e559a52e1f1d6efff432e46026",
+      "bytes": 1865,
+      "status_code": 200,
+      "title": "Box Culvert Construction \u2014 Jharkhand State PWD"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700017_1",
+      "key": "d1a08a48f268204e",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "db776c5dbb73fa6a43d6a65483cc496dd4df6ef304e504399345576825469d03",
+      "bytes": 1862,
+      "status_code": 200,
+      "title": "Bitumen Road Resurfacing \u2014 Jharkhand State PWD"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700018_4",
+      "key": "a79670936ce8131e",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "9af7ec2f802d707fdb45283becd0a260c71e64e74cf6eab8698087e653afd625",
+      "bytes": 1885,
+      "status_code": 200,
+      "title": "Rural Water Supply Pipeline \u2014 Jamshedpur Notified Area Committee"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700019_2",
+      "key": "4d5dc3c52a1685ba",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "803de7d2cdb9248d3998db6a1862dbdc09f2ecae8670f1a84305e2cebf3e0db7",
+      "bytes": 1908,
+      "status_code": 200,
+      "title": "Sewerage Line Rehabilitation \u2014 National Highways Authority of India, Ranchi PIU"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700020_2",
+      "key": "f83239ee5ce8d357",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "d89908a5826aed0cba226c4d94f60d4e92f760145bf1bf187af93bf1a46a13c6",
+      "bytes": 1883,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Steel Authority of India Ltd, Bokaro"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700021_3",
+      "key": "4eeadafede1527a5",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "e5742ab42476e40cb82dc78791b6b02ed02f930a8468da5036be364c73b76e72",
+      "bytes": 1886,
+      "status_code": 200,
+      "title": "Roadside Storm Drain With Kerb Channel \u2014 Jharkhand State PWD"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700022_3",
+      "key": "f18feb9b948f7d9b",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "b7a771f9b88bae3f9d9ef42407234c247e624391421199f432a5e96fb43100e5",
+      "bytes": 1920,
+      "status_code": 200,
+      "title": "Roadside Storm Drain With Kerb Channel \u2014 Jharkhand Urban Infrastructure Development Company"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700023_2",
+      "key": "5aed3c4d7421cf39",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "952de13c75fc5b03e74072ad497c8180c4f7c35718a5b7141d099556fa46aa40",
+      "bytes": 1879,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Jharkhand State PWD"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700024_3",
+      "key": "a9e93e72ce978478",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "f28066d1ef71789af132bb60df6887f51e32e24bd34493762635d8beb176469a",
+      "bytes": 1902,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Jamshedpur Notified Area Committee"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700025_2",
+      "key": "c338e654950263a0",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "1cb02acc2488ea934382eb6603baa05d0cc75bf8578e65ae2778b9832f46ecd2",
+      "bytes": 1893,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 National Highways Authority of India, Ranchi PIU"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700026_3",
+      "key": "60c75ee61167a647",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "52edd7285ce3ebef058cdf6b5078759e5bb8339d99d5dc7860f98aedc317f22a",
+      "bytes": 1882,
+      "status_code": 200,
+      "title": "Rural Water Supply Pipeline \u2014 Jamshedpur Notified Area Committee"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700027_2",
+      "key": "41c844940fb8aaa5",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "d4a73c68e2a34346e0a0207476d1b10fc8a35b904645c1de55e3415c78974019",
+      "bytes": 1916,
+      "status_code": 200,
+      "title": "Rural Water Supply Pipeline \u2014 Jharkhand Urban Infrastructure Development Company"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700028_1",
+      "key": "6c1fc7d56568c446",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "4fa3addeab7e410af84a84ce604289f978c6595b18989d03388be6fbdbc91bed",
+      "bytes": 1955,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Steel Authority of India Ltd, Bokaro"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700029_2",
+      "key": "075d659b58e5dae7",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "896d0f1a6c943caa488415090e3916ab0b1df4aa5f484858895e725e6d9d029d",
+      "bytes": 1878,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Dhanbad Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700030_4",
+      "key": "64f615253331addc",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "fe953674a6a2665800ee0415a86bb90dc44a125ffad093e12465ef57cd3ee386",
+      "bytes": 1893,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Dhanbad Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700031_1",
+      "key": "e0814d914138d5ca",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "647c1a23b0b150e32d79ff5aff807db1190704d12f82ca82bf68e6472acca39d",
+      "bytes": 1896,
+      "status_code": 200,
+      "title": "Rural Water Supply Pipeline \u2014 Jharkhand Urban Infrastructure Development Company"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700032_1",
+      "key": "386b2b68b69ae300",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "6076b00daf6d51a7c12623956fdf4a812325ff59051c7ea911383d7bcce8f269",
+      "bytes": 1860,
+      "status_code": 200,
+      "title": "Bitumen Road Resurfacing \u2014 Central Coalfields Limited"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700033_1",
+      "key": "2f9d05bb493fb44e",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "6afefc62643e32026d4745f93851a2d2961480c3bac5632d90c6de1e2f632c15",
+      "bytes": 1871,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Ranchi Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700034_2",
+      "key": "00ca42ad16548dba",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "e23c5c5b9b47e2c2963e19776aa4161ad5e7db34daaee25896ac8ef830b8013c",
+      "bytes": 1892,
+      "status_code": 200,
+      "title": "Rural Water Supply Pipeline \u2014 National Highways Authority of India, Ranchi PIU"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700035_4",
+      "key": "bd2193f044a7892f",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "fa2310300578dea1aa6e42fa5b71d4659ef3b1c7ed01bd59912a6e54e0069817",
+      "bytes": 1885,
+      "status_code": 200,
+      "title": "Rural Water Supply Pipeline \u2014 Jamshedpur Notified Area Committee"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700036_2",
+      "key": "78ad05681170e1c5",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "d49efcb850835489cee1348a331af0aa4d11c14adad1f67239aef536eff8dade",
+      "bytes": 1858,
+      "status_code": 200,
+      "title": "Internal Colony Roads \u2014 Dhanbad Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700037_4",
+      "key": "4a1e5c3bacc4d704",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "887a9fa63dc2f4ada8cf8b451278e965d6dd2a1560ac912bbc03882cbbab26ac",
+      "bytes": 1890,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Ranchi Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700038_4",
+      "key": "3f19408582343ee6",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "29ce90e80bd8712a3026255ccb357869c63b3347152185016fde6b0d74e0d41f",
+      "bytes": 1900,
+      "status_code": 200,
+      "title": "Rural Water Supply Pipeline \u2014 Jamshedpur Notified Area Committee"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700039_2",
+      "key": "6e6eb5e23b025c24",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "74ac7f823e83ef495a533f948dcb6b35625c62a400e51bbf74caee1f3e2a1db8",
+      "bytes": 1867,
+      "status_code": 200,
+      "title": "Sewerage Line Rehabilitation \u2014 Jharkhand State PWD"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700040_4",
+      "key": "205d782fb8fc500a",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "68ac8d198b22e36c85706beb7d096febb6d124ec2834acc05fe43eacdcbe64b9",
+      "bytes": 1891,
+      "status_code": 200,
+      "title": "Roadside Storm Drain With Kerb Channel \u2014 Dhanbad Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700041_3",
+      "key": "b2efcd5413f532fd",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "44b8f654649ac066c3de8b857c91ce0d2fd6f82d33bb30b24d5bd92a09040000",
+      "bytes": 1877,
+      "status_code": 200,
+      "title": "Bitumen Road Resurfacing \u2014 Jharkhand State PWD"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700042_2",
+      "key": "a435be87e6a72936",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "5bb77c6567b740e6f625c9026ec15dd8a5101b39bcd96bb8d40d3c7b4bb4996d",
+      "bytes": 1871,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Ranchi Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700043_1",
+      "key": "56405433122632e3",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "56cf17695aeb14922605e84608cf19c7317c10351d043f3d394110ea21f6cc6d",
+      "bytes": 1951,
+      "status_code": 200,
+      "title": "Box Culvert Construction \u2014 Steel Authority of India Ltd, Bokaro"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700044_2",
+      "key": "d9deadc378c29659",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "744a9bb8f69c66f8077d6d300b92f0fc82804b458f68fa3bcd6aa0a56ef5513f",
+      "bytes": 1890,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Dhanbad Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700045_3",
+      "key": "2d49cfd8d4c81967",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "1bdc39e074dc9e9b33745e4c6c391fecaf12101fc155e62c900222f656319247",
+      "bytes": 1886,
+      "status_code": 200,
+      "title": "Sewerage Line Rehabilitation \u2014 Jamshedpur Notified Area Committee"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700046_4",
+      "key": "06720e53950d44ae",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "9de52590cd8b7c1ace679123a726e53baa5305efc3b6a31edbbc041fe334ce2f",
+      "bytes": 1878,
+      "status_code": 200,
+      "title": "Internal Colony Roads \u2014 Dhanbad Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700047_1",
+      "key": "1e6376a58cb1f803",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "6ccdd972fc553adf0def26a52f7717c228f30a51cccbc64392cff3c179d4452c",
+      "bytes": 1878,
+      "status_code": 200,
+      "title": "Box Culvert Construction \u2014 Ranchi Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700048_1",
+      "key": "8db75a2c1ef64ebd",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "bbd38a6fbd75230bb657141a44748aa765c102e1a0fe22f60e91ac41832ba956",
+      "bytes": 1892,
+      "status_code": 200,
+      "title": "Roadside Storm Drain With Kerb Channel \u2014 Dhanbad Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700049_2",
+      "key": "6761bf8faf01ff6c",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "bfa8b04ee0e5937805de11eda97ad531f61c460768f9a29664c658d41d12b879",
+      "bytes": 1895,
+      "status_code": 200,
+      "title": "Bitumen Road Resurfacing \u2014 Drinking Water and Sanitation Department, Jharkhand"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700050_1",
+      "key": "e164b6c5f2782db8",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "12f73bd9cd60e6bd8d420f78e78375e36d00ba1711655236df0e5360b592d44a",
+      "bytes": 1904,
+      "status_code": 200,
+      "title": "Roadside Storm Drain With Kerb Channel \u2014 Jharkhand State PWD"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700051_1",
+      "key": "8b22ad0d344e1b7d",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "00a9ca34d3b45471fdd1d7b5c3ca6b79ee9e7e9d8cbbeddc12b7795a65451977",
+      "bytes": 1892,
+      "status_code": 200,
+      "title": "Sewerage Line Rehabilitation \u2014 National Highways Authority of India, Ranchi PIU"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700052_4",
+      "key": "df3d462ad7034bc0",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "f4499cb79e6afda35f672f27ccc7f4e50e39e125d93db9e07dc151ca8689e1e9",
+      "bytes": 1940,
+      "status_code": 200,
+      "title": "Bitumen Road Resurfacing \u2014 Central Coalfields Limited"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700053_4",
+      "key": "90dfc435d2121d8e",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "d720e9bc7ddc707799fbef1160a5c74d1ebf9f6bda306af65b43795626b304cd",
+      "bytes": 1893,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Ranchi Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700054_2",
+      "key": "ea65dff13a5ac541",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "7f79f75231c7c62eb9e6af76d5069ecf7099673f21de47d41aa93cab6de403ae",
+      "bytes": 1890,
+      "status_code": 200,
+      "title": "Roadside Storm Drain With Kerb Channel \u2014 Ranchi Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700055_2",
+      "key": "fb8a8297bbca8103",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "b58cefee7d3a3571581325198193b7ee9b19ffa7760aeb1dc6840832733964d8",
+      "bytes": 1897,
+      "status_code": 200,
+      "title": "Bitumen Road Resurfacing \u2014 National Highways Authority of India, Ranchi PIU"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700056_3",
+      "key": "c289e4fb410ea248",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "48de8033e55403cd1e25016ce174612b4a7f7559f4339a4bbaf53aa895023b79",
+      "bytes": 1883,
+      "status_code": 200,
+      "title": "Box Culvert Construction \u2014 Jamshedpur Notified Area Committee"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700057_3",
+      "key": "3e38cbc1c633f8ea",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "cfcd3cdeec666781f91861ce9f3643ee28cc0dd32f8b37bf4978a54b1c0a540f",
+      "bytes": 1879,
+      "status_code": 200,
+      "title": "Overhead Water Tank Construction \u2014 Ranchi Municipal Corporation"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700058_2",
+      "key": "b66b88c9124fa79a",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "e400ecfe86417a3612b4fec7ed77eef973e3dec9fffc80d844e4d9c002fb9b4d",
+      "bytes": 1890,
+      "status_code": 200,
+      "title": "Box Culvert Construction \u2014 National Highways Authority of India, Ranchi PIU"
+    },
+    {
+      "url": "https://eprocure.gov.in/eprocure/app?component=view&tender=2026_JHKD_700059_1",
+      "key": "ea1fb72ee8591b0c",
+      "retrieved_at": "2026-12-02T19:11:17+00:00",
+      "content_sha256": "df7765cbc76b93235303dd14210bf77b215b4f91e49f3cb9cd96845b1170df3f",
+      "bytes": 1889,
+      "status_code": 200,
+      "title": "Stormwater Drain Construction \u2014 Jamshedpur Notified Area Committee"
+    }
+  ]
+}

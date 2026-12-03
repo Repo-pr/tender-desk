@@ -1,0 +1,74 @@
+[
+  {
+    "label": "latest-active",
+    "url": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "wait_ms": 0,
+    "seconds": 91.3,
+    "ok": false,
+    "error": "0  The read operation timed out"
+  },
+  {
+    "label": "by-organisation",
+    "url": "https://eprocure.gov.in/eprocure/app?page=FrontEndTendersByOrganisation&service=page",
+    "wait_ms": 0,
+    "seconds": 22.5,
+    "ok": true,
+    "error": null,
+    "md_chars": 607,
+    "html_chars": 1112,
+    "md_links": 0,
+    "html_links": 0
+  },
+  {
+    "label": "by-location",
+    "url": "https://eprocure.gov.in/eprocure/app?page=FrontEndTendersByLocation&service=page",
+    "wait_ms": 0,
+    "seconds": 91.2,
+    "ok": false,
+    "error": "0  The read operation timed out"
+  },
+  {
+    "label": "advanced-search",
+    "url": "https://eprocure.gov.in/eprocure/app?page=FrontEndAdvancedSearch&service=page",
+    "wait_ms": 0,
+    "seconds": 91.0,
+    "ok": false,
+    "error": "0  The read operation timed out"
+  },
+  {
+    "label": "tender-status",
+    "url": "https://eprocure.gov.in/eprocure/app?page=WebTenderStatusLists&service=page",
+    "wait_ms": 0,
+    "seconds": 43.6,
+    "ok": true,
+    "error": null,
+    "md_chars": 607,
+    "html_chars": 1114,
+    "md_links": 0,
+    "html_links": 0
+  },
+  {
+    "label": "landing",
+    "url": "https://eprocure.gov.in/eprocure/app",
+    "wait_ms": 0,
+    "seconds": 91.2,
+    "ok": false,
+    "error": "0  The read operation timed out"
+  },
+  {
+    "label": "tender-status",
+    "url": "https://eprocure.gov.in/eprocure/app?page=WebTenderStatusLists&service=page",
+    "wait_ms": 10000,
+    "seconds": 91.0,
+    "ok": false,
+    "error": "0  The read operation timed out"
+  },
+  {
+    "label": "by-organisation",
+    "url": "https://eprocure.gov.in/eprocure/app?page=FrontEndTendersByOrganisation&service=page",
+    "wait_ms": 10000,
+    "seconds": 91.4,
+    "ok": false,
+    "error": "0  The read operation timed out"
+  }
+]

@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tender Desk</title>
+<style>
+:root{
+  --paper:#faf9f7; --card:#fff; --ink:#1a1c20; --ink-2:#44474e; --muted:#7c8089;
+  --line:#e6e3dd; --line-2:#f0eeea;
+  --navy:#1e3a5f; --navy-soft:#eef2f7;
+  --ok:#1e6b47; --ok-bg:#edf5f0;
+  --no:#8f3230; --no-bg:#fbeeed;
+  --hold:#8a6118; --hold-bg:#fdf4e4;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;display:flex;background:var(--paper);color:var(--ink);
+  font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;
+}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* ---------------------------------------------------------------- rail */
+aside{
+  width:252px;flex:none;background:var(--card);border-right:1px solid var(--line);
+  display:flex;flex-direction:column;height:100vh;position:sticky;top:0;
+}
+.brand{padding:22px 22px 18px;border-bottom:1px solid var(--line-2)}
+.brand h1{font:600 20px/1.2 var(--serif);margin:0;letter-spacing:-.01em}
+.brand .tag{font-size:11.5px;color:var(--muted);margin-top:3px;letter-spacing:.03em;text-transform:uppercase}
+
+nav{padding:12px 12px;flex:1;overflow:auto}
+nav a{
+  display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:7px;
+  color:var(--ink-2);text-decoration:none;font-size:14.5px;cursor:pointer;margin-bottom:2px;
+}
+nav a:hover{background:var(--line-2)}
+nav a.on{background:var(--navy);color:#fff;font-weight:500}
+nav a .ct{
+  margin-left:auto;font:11.5px var(--mono);background:var(--line-2);
+  color:var(--ink-2);padding:1px 7px;border-radius:10px;
+}
+nav a.on .ct{background:rgba(255,255,255,.2);color:#fff}
+
+.runner{padding:14px 16px;border-top:1px solid var(--line-2)}
+.runner .st{font-size:12px;color:var(--muted);margin-bottom:8px;min-height:16px}
+.bar{height:4px;background:var(--line-2);border-radius:3px;overflow:hidden;margin-bottom:10px}
+.bar>i{display:block;height:100%;background:var(--navy);transition:width .3s}
+.who{padding:13px 16px;border-top:1px solid var(--line-2);font-size:12px;color:var(--muted)}
+.who b{display:block;color:var(--ink-2);font-size:13px;font-weight:500}
+
+/* ---------------------------------------------------------------- main */
+main{flex:1;min-width:0;height:100vh;overflow:auto}
+.wrap{max-width:1000px;margin:0 auto;padding:34px 38px 90px}
+.view{display:none} .view.on{display:block}
+h2{font:600 26px/1.2 var(--serif);margin:0 0 6px;letter-spacing:-.015em}
+.lede{color:var(--muted);font-size:14.5px;margin:0 0 26px;max-width:62ch}
+h3{font:600 11.5px/1 var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 12px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:11px}
+.pad{padding:20px}
+
+button{
+  font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:8px 15px;border-radius:7px;cursor:pointer;transition:.12s;
+}
+button:hover:not(:disabled){border-color:#c9c5bd;background:#fdfcfb}
+button:disabled{opacity:.4;cursor:not-allowed}
+button.primary{background:var(--navy);border-color:var(--navy);color:#fff;width:100%}
+button.primary:hover:not(:disabled){background:#17304f}
+button.yes{background:var(--ok);border-color:var(--ok);color:#fff}
+button.no{background:var(--no);border-color:var(--no);color:#fff}
+button.sm{padding:5px 11px;font-size:13px}
+button.ghost{background:transparent}
+
+.pill{display:inline-block;padding:2.5px 9px;border-radius:20px;font:600 11px/1.5 var(--sans);letter-spacing:.04em}
+.ELIGIBLE{background:var(--ok-bg);color:var(--ok)}
+.NOT_ELIGIBLE{background:var(--no-bg);color:var(--no)}
+.NEEDS_HUMAN{background:var(--hold-bg);color:var(--hold)}
+.neutral{background:var(--line-2);color:var(--ink-2)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px;margin-bottom:18px}
+.big .n{font:600 56px/1 var(--serif);letter-spacing:-.03em}
+.big .n small{font-size:26px;color:var(--muted);margin-left:2px}
+.big .l{color:var(--muted);font-size:13px;margin-top:7px}
+.claim{font-size:14px;line-height:1.6;color:var(--ink-2);border-left:2px solid var(--navy);padding-left:14px}
+.claim b{color:var(--ink)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.stat{padding:15px 16px}
+.stat .n{font:600 25px/1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stat .l{color:var(--muted);font-size:12px;margin-top:5px}
+
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font:600 10.5px/1 var(--sans);text-transform:uppercase;letter-spacing:.08em;
+   color:var(--muted);padding:0 12px 9px;border-bottom:1px solid var(--line)}
+td{padding:11px 12px;border-bottom:1px solid var(--line-2);vertical-align:top}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fdfcfa}
+
+/* queue split */
+.split{display:grid;grid-template-columns:268px minmax(0,1fr);gap:18px;align-items:start}
+.qlist{max-height:calc(100vh - 230px);overflow:auto}
+.qitem{padding:12px 14px;border-bottom:1px solid var(--line-2);cursor:pointer}
+.qitem:last-child{border-bottom:none}
+.qitem:hover{background:#fdfcfa}
+.qitem.on{background:var(--navy-soft);box-shadow:inset 3px 0 0 var(--navy)}
+.qitem .id{font:12.5px var(--mono);color:var(--ink-2)}
+.qitem .cls{font-size:11px;color:var(--muted);margin-top:3px;letter-spacing:.03em}
+
+.cite{border-left:2px solid var(--line);padding:9px 0 9px 15px;margin:11px 0}
+.cite q{display:block;font:15px/1.6 var(--serif);color:var(--ink)}
+.cite .meta{font:11px var(--mono);color:var(--muted);margin-top:7px;word-break:break-all}
+.cite .why{font-size:13px;color:var(--ink-2);margin-top:6px}
+
+.field{width:100%;font:inherit;padding:10px 13px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.field:focus{outline:none;border-color:var(--navy)}
+.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+
+dl.kv{display:grid;grid-template-columns:140px minmax(0,1fr);gap:7px 16px;font-size:13.5px;margin:0}
+dl.kv dt{color:var(--muted)}
+dl.kv dd{margin:0}
+
+pre.block{background:var(--paper);border:1px solid var(--line);border-radius:8px;
+  padding:12px 14px;font:12.5px/1.6 var(--mono);white-space:pre-wrap;overflow-x:auto;margin:12px 0 0}
+.warn{color:var(--hold);font-weight:600}
+.empty{color:var(--muted);font-size:14px;padding:30px 0;text-align:center}
+details>summary{cursor:pointer;color:var(--navy);font-size:13px;padding:4px 0}
+.sep{height:1px;background:var(--line-2);margin:18px 0}
+.flex{display:flex;gap:10px;align-items:center}
+.grow{flex:1}
+
+/* ------------------------------------------------------- motion */
+@keyframes slidein{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flash{from{background:var(--navy-soft)}to{background:transparent}}
+@keyframes pop{0%{transform:scale(.94);opacity:0}60%{transform:scale(1.02)}100%{transform:scale(1);opacity:1}}
+
+.view.on{animation:fadein .18s ease both}
+.card{animation:fadein .2s ease both}
+
+.spinner{
+  display:inline-block;width:13px;height:13px;border:2px solid currentColor;
+  border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite;
+  vertical-align:-2px;margin-right:7px;
+}
+.live{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--navy);
+  animation:pulse 1.1s ease-in-out infinite;margin-right:7px;vertical-align:1px}
+
+/* feed */
+.feed{max-height:420px;overflow:auto}
+.frow{display:flex;align-items:center;gap:12px;padding:11px 16px;border-bottom:1px solid var(--line-2);
+  animation:slidein .26s ease both}
+.frow:last-child{border-bottom:none}
+.frow.fresh{animation:slidein .26s ease both,flash 1.3s ease both}
+.frow .fid{font:12.5px var(--mono);color:var(--ink-2);width:150px;flex:none}
+.frow .forg{font-size:13px;color:var(--muted);flex:1;min-width:0;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap}
+.frow .fby{font:11.5px var(--mono);color:var(--navy);flex:none}
+.frow.reading{opacity:.6}
+
+/* toasts */
+#toasts{position:fixed;right:22px;bottom:22px;display:flex;flex-direction:column;
+  gap:9px;z-index:50;pointer-events:none}
+.toast{
+  background:var(--ink);color:#fff;padding:11px 16px;border-radius:9px;font-size:13.5px;
+  box-shadow:0 8px 24px rgba(0,0,0,.18);animation:pop .22s ease both;max-width:340px;
+}
+.toast.good{background:var(--ok)} .toast.bad{background:var(--no)}
+.toast b{font-weight:600}
+
+.banner{display:flex;gap:12px;align-items:flex-start;padding:13px 16px;border-radius:9px;
+  font-size:13.5px;margin-bottom:18px;border:1px solid}
+.banner.warn-b{background:var(--hold-bg);border-color:#ecd9ab;color:#6d4c13}
+.banner.ok-b{background:var(--ok-bg);border-color:#cfe5da;color:var(--ok)}
+.banner b{display:block;margin-bottom:2px}
+.banner .meta{font:11px var(--mono);opacity:.8;margin-top:4px;word-break:break-all}
+tbody tr{animation:slidein .2s ease both}
+.qitem{animation:slidein .2s ease both}
+.stat .n{transition:color .2s}
+.stat .n.bump{color:var(--navy)}
+@media(max-width:900px){.hero,.split{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<div id="toasts"></div>
+<aside>
+  <div class="brand">
+    <h1>Tender Desk</h1>
+    <div class="tag">Eligibility review</div>
+  </div>
+  <nav>
+    <a data-v="overview" class="on">Overview</a>
+    <a data-v="queue">Queue <span class="ct" id="n-queue">0</span></a>
+    <a data-v="audit">Audit</a>
+    <a data-v="ledger">Ledger <span class="ct" id="n-rules">0</span></a>
+    <a data-v="tenders">Tenders <span class="ct" id="n-tenders">0</span></a>
+  </nav>
+  <div class="runner">
+    <div class="st" id="runstate">ready</div>
+    <div class="bar"><i id="runbar" style="width:0"></i></div>
+    <button class="primary" id="run">Run next batch</button>
+  </div>
+  <div class="who">
+    <b id="bidder">—</b>
+    <span id="corpusline">—</span>
+  </div>
+</aside>
+
+<main><div class="wrap">
+
+  <!-- OVERVIEW -->
+  <section class="view on" id="v-overview">
+    <div id="debarment"></div>
+    <h2>Overview</h2>
+    <p class="lede">Public tender notices, read and ruled on against one bidder's credentials.
+      What the system cannot settle, you settle — and each decision you make is written into a rule it can apply next time.</p>
+
+    <div class="hero">
+      <div class="card pad big">
+        <div class="n" id="h-auto">—<small>%</small></div>
+        <div class="l" id="h-auto-l">no batch has run yet</div>
+      </div>
+      <div class="card pad">
+        <div class="claim" id="h-claim">
+          The claim is two numbers together. <b>Automation rising while audit
+          disagreement stays flat</b> means the rules are sound. Rising automation
+          with rising disagreement means they were approved too broadly — and the
+          scope guard should have caught it.
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="card stat"><div class="n" id="s-processed">0</div><div class="l">notices read</div></div>
+      <div class="card stat"><div class="n" id="s-queued">0</div><div class="l">sent to you</div></div>
+      <div class="card stat"><div class="n" id="s-rules">0</div><div class="l">rules in force</div></div>
+      <div class="card stat"><div class="n" id="s-oos">0</div><div class="l">scope refusals</div></div>
+    </div>
+
+    <h3>Automation, batch over batch</h3>
+    <div class="card pad" style="margin-bottom:22px"><div id="curve"></div></div>
+
+    <div class="flex" style="margin:26px 0 12px">
+      <h3 id="feed-h" style="margin:0">Decisions</h3>
+      <div class="grow"></div>
+      <a href="/api/results" download class="mono"
+         style="font-size:12.5px;color:var(--navy);text-decoration:none">download results.json ↓</a>
+    </div>
+    <div class="card feed" id="feed"></div>
+  </section>
+
+  <!-- QUEUE -->
+  <section class="view" id="v-queue">
+    <h2>Reviewer queue</h2>
+    <p class="lede">Cases the system refused to decide. Each shows the clause that stopped it,
+      quoted from the notice, with where and when it was read.</p>
+    <div id="drafts"></div>
+    <div class="split">
+      <div class="card qlist" id="qlist"></div>
+      <div id="qdetail"></div>
+    </div>
+  </section>
+
+  <!-- AUDIT -->
+  <section class="view" id="v-audit">
+    <h2>Blind audit</h2>
+    <p class="lede">An automation rate on its own proves nothing — it rises fastest when rules are
+      reckless. So a fixed sample of the cases the system settled on its own comes back to you,
+      with its verdict hidden until you have called every one.</p>
+    <div id="audit"></div>
+  </section>
+
+  <!-- LEDGER -->
+  <section class="view" id="v-ledger">
+    <h2>Rule ledger</h2>
+    <p class="lede">Every rule learned from a decision you made. Nothing here acts until you approve it,
+      and nothing acts outside the scope you approved it for.</p>
+    <div class="card" id="ledger"></div>
+  </section>
+
+  <!-- TENDERS -->
+  <section class="view" id="v-tenders">
+    <h2>Tenders</h2>
+    <p class="lede">Every notice processed, and what became of it.</p>
+    <div class="card" id="tenders"></div>
+    <div id="tdetail"></div>
+  </section>
+
+</div></main>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const inr=n=>n==null?"—":"₹"+Number(n).toLocaleString("en-IN");
+const pct=v=>Math.round(v*100)+"%";
+let S=null, poll=null, sel=null, view="overview";
+let seen=new Set(), wasRunning=false, lastRules=0;
+
+async function api(p,b){
+  const o=b?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)}:{};
+  return (await fetch(p,o)).json();
+}
+
+function toast(msg,kind=""){
+  const el=document.createElement("div");
+  el.className="toast "+kind; el.innerHTML=msg;
+  $("#toasts").appendChild(el);
+  setTimeout(()=>{el.style.transition="opacity .3s,transform .3s";
+    el.style.opacity="0";el.style.transform="translateY(6px)";
+    setTimeout(()=>el.remove(),320);},3400);
+}
+
+function busy(btn,label){
+  if(!btn)return ()=>{};
+  const html=btn.innerHTML, dis=btn.disabled;
+  btn.innerHTML=`<span class="spinner"></span>${label}`; btn.disabled=true;
+  return ()=>{btn.innerHTML=html; btn.disabled=dis;};
+}
+
+function setNum(el,value){
+  if(!el)return;
+  if(el.textContent!==String(value)){
+    el.textContent=value;
+    el.classList.add("bump"); setTimeout(()=>el.classList.remove("bump"),420);
+  }
+}
+
+$$("nav a").forEach(a=>a.onclick=()=>{
+  view=a.dataset.v;
+  $$("nav a").forEach(x=>x.classList.toggle("on",x===a));
+  $$(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+view));
+});
+
+async function refresh(){
+  S=await api("/api/state"); draw();
+  const r=S.progress.running;
+
+  $("#run").disabled=r;
+  $("#run").innerHTML = r
+    ? `<span class="spinner"></span>Reading…`
+    : (S.curve.length>=S.corpus.batches ? "All batches done" : "Run next batch");
+  if(S.curve.length>=S.corpus.batches) $("#run").disabled=true;
+
+  // A batch just finished: say so, and point at what it produced.
+  if(wasRunning && !r){
+    const last=S.curve[S.curve.length-1];
+    if(last) toast(`<b>Batch ${S.curve.length} done</b> — ${pct(last.automation_rate)} settled automatically, ${last.queued} for you`,"good");
+  }
+  wasRunning=r;
+
+  if(r&&!poll) poll=setInterval(refresh,900);
+  if(!r&&poll){clearInterval(poll);poll=null;}
+}
+
+function draw(){
+  const c=S.curve, last=c[c.length-1];
+
+  $("#bidder").textContent=S.corpus.bidder||"Reviewer";
+  $("#corpusline").textContent=`${S.corpus.tenders} notices · ${S.corpus.batches} batches`;
+  $("#n-queue").textContent=S.queue.length;
+  $("#n-rules").textContent=S.ledger.summary.rules_approved;
+  $("#n-tenders").textContent=S.tenders.length;
+
+  const p=S.progress;
+  $("#runstate").innerHTML = p.running
+    ? `<span class="live"></span>batch ${p.batch} — ${p.done} of ${p.total}`
+    : esc(p.message);
+  $("#runbar").style.width=p.running&&p.total?Math.max(4,p.done/p.total*100)+"%":(p.running?"4%":"0");
+
+  $("#h-auto").innerHTML=last?pct(last.automation_rate).replace("%","<small>%</small>"):"—<small>%</small>";
+  $("#h-auto-l").textContent=last
+    ? `settled without you in batch ${c.length} — ${last.auto_handled} of ${last.total}`
+    : "no batch has run yet";
+  setNum($("#s-processed"),S.totals.processed);
+  setNum($("#s-queued"),S.totals.queued);
+  setNum($("#s-rules"),S.ledger.summary.rules_approved);
+  setNum($("#s-oos"),S.ledger.summary.out_of_scope_attempts);
+
+  drawDebarment(); drawCurve(c); drawFeed(); drawDrafts(); drawQueue(); drawAudit(); drawLedger(); drawTenders();
+}
+
+function drawCurve(rows){
+  if(!rows.length){$("#curve").innerHTML=`<div class="empty">Run a batch to start the curve.</div>`;return;}
+  const W=700,H=220,L=46,R=18,T=26,B=36,n=rows.length;
+  const x=i=>n===1?(L+(W-L-R)/2):L+i*(W-L-R)/(n-1);
+  const y=v=>H-B-v*(H-T-B);
+  const pts=rows.map((r,i)=>[x(i),y(r.automation_rate)]);
+  const path=pts.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join(" ");
+  const area=`${path} L ${pts[pts.length-1][0].toFixed(1)} ${y(0)} L ${pts[0][0].toFixed(1)} ${y(0)} Z`;
+  const grid=[0,.25,.5,.75,1].map(v=>
+    `<line x1="${L}" y1="${y(v)}" x2="${W-R}" y2="${y(v)}" stroke="${v?'#f0eeea':'#e6e3dd'}"/>
+     <text x="${L-10}" y="${y(v)+4}" text-anchor="end" font-size="10.5" fill="#9b9ea6" font-family="ui-monospace,monospace">${v*100}</text>`).join("");
+  const dots=pts.map((p,i)=>
+    `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="#fff" stroke="#1e3a5f" stroke-width="2.5"/>
+     <text x="${p[0]}" y="${p[1]-14}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1a1c20">${pct(rows[i].automation_rate)}</text>
+     <text x="${p[0]}" y="${H-12}" text-anchor="middle" font-size="11" fill="#7c8089">${esc(rows[i].batch)}</text>`).join("");
+  $("#curve").innerHTML=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">
+    <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#1e3a5f" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#1e3a5f" stop-opacity="0"/></linearGradient></defs>
+    ${grid}<path d="${area}" fill="url(#g)"/>
+    <path d="${path}" fill="none" stroke="#1e3a5f" stroke-width="2.5" stroke-linejoin="round"/>${dots}</svg>`;
+}
+
+function drawDebarment(){
+  const d=S.debarment; if(!d){$("#debarment").innerHTML="";return;}
+  const bad=!d.checked;
+  $("#debarment").innerHTML=`<div class="banner ${bad?"warn-b":"ok-b"}">
+    <div><b>${bad?"Debarment not verified":"Debarment verified"}</b>
+      ${esc(d.note)}
+      <div class="meta">${esc(d.source)} · ${esc(d.at)}</div></div></div>`;
+}
+
+function drawFeed(){
+  const f=S.feed||[], p=S.progress;
+  $("#feed-h").innerHTML = p.running ? `<span class="live"></span>Reading now` : "Decisions";
+
+  if(!f.length && !p.running){
+    $("#feed").innerHTML=`<div class="empty">Run a batch — each notice appears here as it is decided.</div>`;
+    return;
+  }
+
+  const reading = p.running && p.current
+    ? `<div class="frow reading"><span class="spinner" style="color:var(--navy)"></span>
+         <span class="fid">${esc(p.current)}</span>
+         <span class="forg">reading the notice…</span></div>`
+    : "";
+
+  $("#feed").innerHTML = reading + f.map(r=>{
+    const fresh = !seen.has(r.tender_id);
+    seen.add(r.tender_id);
+    return `<div class="frow ${fresh?"fresh":""}">
+      <span class="fid">${esc(r.tender_id)}</span>
+      <span class="pill ${esc(r.disposition)}">${esc((r.disposition||"").replace("_"," "))}</span>
+      <span class="forg">${esc(r.headline||r.organisation||"")}</span>
+      ${r.settled_by_rule?`<span class="fby">${esc(r.settled_by_rule)}</span>`:""}
+    </div>`;
+  }).join("");
+}
+
+function drawDrafts(){
+  const d=S.drafts;
+  if(!d.length){$("#drafts").innerHTML="";return;}
+  $("#drafts").innerHTML=d.map(r=>{
+    const s=r.scope,b=[];
+    if(s.criterion_kinds)b.push("clause type: "+s.criterion_kinds.join(", "));
+    if(s.client_types)b.push("client: "+s.client_types.join(", "));
+    if(s.categories)b.push("category: "+s.categories.join(", "));
+    if(s.value_ratio_min!=null&&s.value_ratio_max!=null)
+      b.push("value ratio "+s.value_ratio_min.toFixed(2)+"–"+s.value_ratio_max.toFixed(2));
+    else if(s.value_ratio_min!=null)b.push("value ratio ≥ "+s.value_ratio_min.toFixed(2));
+    if(s.expires_on)b.push("expires "+s.expires_on);
+
+    const g = r.regression || {ok:true, checked:0, dangerous:[], safe:[]};
+    const safeCount = (g.safe||[]).length;
+    let gate = "";
+    if (g.dangerous && g.dangerous.length) {
+      gate = `<div class="banner warn-b" style="margin-top:14px">
+        <div><b>REGRESSION — ${g.dangerous.length} dangerous flip(s)</b>
+          Approving this rule would silently change ${g.dangerous.length} already-decided
+          tender(s) from NOT_ELIGIBLE to ELIGIBLE. The ledger refuses rules that do this.
+          <div style="margin-top:6px">${g.dangerous.slice(0,5).map(h=>
+            `<code style="font:12.5px var(--mono)">${esc(h.tender_id)}</code>
+             <span class="muted" style="font-size:12px"> (was ${esc(h.prior)} by ${esc(h.source)}${h.settled_by?' via '+esc(h.settled_by):''})</span>`
+          ).join("<br>")}</div>
+        </div></div>`;
+    } else if (g.checked) {
+      gate = `<div class="banner ok-b" style="margin-top:14px">
+        <div><b>Regression clear</b> — checked against ${g.checked} already-decided case(s).
+        ${safeCount?`${safeCount} would return to the queue, none change into ELIGIBLE.`:"Nothing would change."}
+        </div></div>`;
+    }
+
+    const blocked = g.dangerous && g.dangerous.length;
+    return `<div class="card pad" style="border-color:#1e3a5f;margin-bottom:18px">
+      <h3 style="color:#1e3a5f">Rule awaiting your approval</h3>
+      <div style="font:17px/1.5 var(--serif);margin:4px 0 14px">${esc(r.stated)}</div>
+      <dl class="kv">
+        <dt>would decide</dt><dd><span class="pill ${r.decides}">${r.decides}</span></dd>
+        <dt>only for</dt><dd>${b.length?esc(b.join(" · ")):"<span class='warn'>anything — unconstrained</span>"}</dd>
+        <dt>learned from</dt><dd class="mono">${esc(r.taught_by_case)}</dd>
+        <dt>generalises because</dt><dd>${esc(r.rationale)}</dd>
+      </dl>
+      ${r.clean?"":`<pre class="block">${esc(r.conflicts)}</pre>`}
+      ${gate}
+      <div class="sep"></div>
+      <div class="row">
+        <button class="yes" onclick="ruleDecide('${r.rule_id}',true,event)" ${blocked?"disabled title='refused by the regression harness'":""}>Approve</button>
+        <button class="no" onclick="ruleDecide('${r.rule_id}',false,event)">Reject</button>
+        ${blocked?`<button class="sm ghost" style="color:var(--no)" onclick="ruleForce('${r.rule_id}',event)">Force-approve anyway</button>`:""}
+        <span style="color:var(--muted);font-size:13px">It does nothing until approved, and your name goes on it.</span>
+      </div></div>`;
+  }).join("");
+}
+
+async function ruleForce(id,ev){
+  if(!confirm("Force-approve? The regression harness refused this rule because it would flip at least one already-decided tender from NOT_ELIGIBLE to ELIGIBLE. The override is logged.")) return;
+  const done=busy(ev&&ev.target,"Overriding…");
+  const r=await fetch('/api/rule',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({rule_id:id,approve:true,approver:"reviewer",force:true})}).then(x=>x.json());
+  done();
+  toast(r.status==="approved"
+    ? `<b>${id} force-approved</b> — the override is in the ledger`
+    : (r.error||"could not approve"), r.status==="approved"?"":"bad");
+  refresh();
+}
+
+function drawQueue(){
+  const q=S.queue;
+  if(!q.length){
+    $("#qlist").innerHTML=`<div class="empty">Nothing waiting.</div>`;
+    $("#qdetail").innerHTML=`<div class="card pad empty">Run a batch — what the system refuses to decide arrives here.</div>`;
+    return;
+  }
+  if(!q.find(i=>i.tender_id===sel)) sel=q[0].tender_id;
+  $("#qlist").innerHTML=q.map(i=>`<div class="qitem ${i.tender_id===sel?"on":""}" onclick="pick('${esc(i.tender_id)}')">
+      <div class="id">${esc(i.tender_id)}</div>
+      <div class="cls">${esc(i.exception_class.replace(/_/g," ").toLowerCase())}</div></div>`).join("");
+  showCase(sel);
+}
+
+function pick(id){sel=id;drawQueue();}
+
+async function showCase(id){
+  const t=await api("/api/tender/"+encodeURIComponent(id));
+  if(t.error){$("#qdetail").innerHTML=`<div class="card pad empty">${esc(t.error)}</div>`;return;}
+  const checks=Object.fromEntries((t.checks||[]).map(c=>[c.id,c]));
+  const open=(t.checks||[]).filter(c=>c.outcome==="UNDECIDED");
+
+  $("#qdetail").innerHTML=`<div class="card pad">
+    <div class="flex"><div class="grow">
+      <div class="mono" style="font-size:13px;color:var(--ink-2)">${esc(t.tender_id)}</div>
+      <div style="font:600 18px/1.3 var(--serif);margin-top:3px">${esc(t.organisation||"")}</div>
+    </div><div style="text-align:right">
+      <div class="mono" style="font-size:15px">${inr(t.tender_value_inr)}</div>
+      <div style="font-size:12px;color:var(--muted)">${esc(t.client_type||"")}</div>
+    </div></div>
+
+    <div class="sep"></div>
+    <h3>Why it stopped</h3>
+    ${open.map(c=>{
+      const cr=(t.criteria||[]).find(x=>x.id===c.id)||{};
+      return `<div class="cite">
+        <q>${esc(cr.snippet||c.reason)}</q>
+        <div class="why">${esc(c.reason)}</div>
+        <div class="meta">${esc(cr.url||"")} · read ${esc(cr.retrieved_at||"")}</div></div>`;
+    }).join("")||`<div class="empty">${esc((t.reasons||[]).join(" "))}</div>`}
+
+    <details><summary>all ${(t.criteria||[]).length} clauses read from this notice</summary>
+      ${(t.criteria||[]).map(c=>{
+        const ch=checks[c.id]||{};
+        return `<div class="cite"><div style="margin-bottom:5px">
+          <span class="mono" style="font-size:11.5px">${esc(c.id)} · ${esc(c.kind)}</span>
+          ${ch.outcome?`<span class="pill ${ch.outcome==="MET"?"ELIGIBLE":ch.outcome==="FAILED"?"NOT_ELIGIBLE":"NEEDS_HUMAN"}" style="margin-left:6px">${esc(ch.outcome)}</span>`:""}
+          </div><q>${esc(c.snippet)}</q>
+          ${ch.reason?`<div class="why">${esc(ch.reason)}</div>`:""}</div>`;
+      }).join("")}
+      ${(t.dropped||[]).length?`<pre class="block">${t.dropped.map(esc).join("\n")}\n\nA quote that cannot be found in the source is discarded, not trusted.</pre>`:""}
+    </details>
+
+    <div class="sep"></div>
+    <h3>Your decision</h3>
+    <input class="field" id="note" placeholder="Why? One line — the rule is written from this.">
+    <div class="row" style="margin-top:11px">
+      <button class="yes" onclick="resolve('${esc(t.tender_id)}','eligible',event)">Eligible</button>
+      <button class="no" onclick="resolve('${esc(t.tender_id)}','not_eligible',event)">Not eligible</button>
+    </div></div>`;
+}
+
+async function resolve(id,v,ev){
+  const note=($("#note")||{}).value||"";
+  if(!note.trim()){
+    $("#note").focus(); $("#note").style.borderColor="var(--no)";
+    toast("Write one line on why — the rule is written from it.","bad");
+    return;
+  }
+  const done=busy(ev&&ev.target,"Writing the rule…");
+  $("#qdetail").innerHTML=`<div class="card pad empty">
+    <span class="spinner" style="color:var(--navy)"></span>reading your decision and drafting a rule…</div>`;
+  const r=await api("/api/resolve",{tender_id:id,verdict:v,note});
+  done(); sel=null;
+  if(r.rule) toast(`<b>${r.rule.rule_id} drafted</b> — review it above, it does nothing until approved`);
+  else toast("Decision recorded. Nothing reusable, so the next similar case comes back to you.");
+  refresh();
+}
+
+async function ruleDecide(id,ok,ev){
+  const done=busy(ev&&ev.target,ok?"Approving…":"Rejecting…");
+  const r=await api("/api/rule",{rule_id:id,approve:ok,approver:"reviewer"});
+  done();
+  if (r && r.error && r.regression) {
+    toast(`<b>${id} REFUSED</b> — ${r.regression.dangerous.length} already-decided case(s) would flip to ELIGIBLE`, "bad");
+  } else {
+    toast(ok?`<b>${id} approved</b> — in force from the next batch`
+            :`${id} rejected — nothing was added to the ledger`, ok?"good":"");
+  }
+  refresh();
+}
+
+function drawAudit(){
+  const a=S.audit;
+  if(!a.started){
+    $("#audit").innerHTML=`<div class="card pad">
+      <p style="margin-top:0;color:var(--ink-2)">A sample of ${a.n} will be drawn from the cases the system
+      settled on its own, using seed <span class="mono">${a.seed}</span> — fixed now, before any result exists,
+      so the sample cannot be picked after seeing which cases look good.</p>
+      <button class="yes" onclick="startAudit(event)" ${S.totals.auto?"":"disabled"}>Draw the sample</button>
+      ${S.totals.auto?"":`<span style="color:var(--muted);font-size:13px;margin-left:10px">Run a batch first.</span>`}
+    </div>`;return;
+  }
+  if(!a.complete){
+    const id=a.pending[0];
+    $("#audit").innerHTML=`<div class="card pad">
+      <h3>${a.n-a.remaining} of ${a.n} called</h3>
+      <div class="bar" style="margin:10px 0 20px"><i style="width:${(a.n-a.remaining)/a.n*100}%"></i></div>
+      <div class="mono" style="font-size:14px;margin-bottom:6px">${esc(id)}</div>
+      <p style="color:var(--muted);font-size:13.5px;margin:0 0 16px">
+        Open it, decide it yourself. The system's verdict stays hidden until all ${a.n} are called.</p>
+      <div class="row">
+        <button class="sm ghost" onclick="auditPeek('${esc(id)}')">Read the notice</button>
+        <div class="grow"></div>
+        <button class="yes" onclick="auditCall('${esc(id)}','eligible',event)">Eligible</button>
+        <button class="no" onclick="auditCall('${esc(id)}','not_eligible',event)">Not eligible</button>
+      </div>
+      <div id="peek"></div></div>`;return;
+  }
+  const bad=a.disagreements.length;
+  $("#audit").innerHTML=`<div class="hero">
+      <div class="card pad big"><div class="n">${pct(a.disagreement_rate)}</div>
+        <div class="l">disagreement across ${a.n} audited cases</div></div>
+      <div class="card pad"><div class="claim">
+        ${bad===0?"<b>No disagreements.</b> The automation gain was not bought with errors."
+                 :`<b>${bad} of ${a.n} disagreed.</b> Worth checking whether a rule was approved wider than it should have been.`}
+        ${a.false_eligible.length?`<br><br><span class="warn">${a.false_eligible.length} wrongly called eligible</span> — the costly direction.`
+          :"<br><br>No tender was wrongly called eligible."}
+      </div></div></div>
+    <div class="card"><table>
+      <tr><th>Tender</th><th>You said</th><th>System said</th><th></th></tr>
+      ${a.decided.map(d=>`<tr><td class="mono">${esc(d.tender_id)}</td>
+        <td><span class="pill ${d.human}">${d.human}</span></td>
+        <td><span class="pill ${d.system}">${d.system}</span></td>
+        <td>${d.agrees?'<span style="color:var(--ok)">agrees</span>':'<span style="color:var(--no)">differs</span>'}</td></tr>`).join("")}
+    </table></div>`;
+}
+async function startAudit(ev){
+  const done=busy(ev&&ev.target,"Drawing…");
+  const r=await api("/api/audit/start",{}); done();
+  if(r.error) toast(r.error,"bad");
+  else toast(`<b>${r.n} cases drawn</b> — the system's verdicts stay hidden until you call them all`);
+  refresh();
+}
+async function auditCall(id,v,ev){
+  const done=busy(ev&&ev.target,"Recording…");
+  const r=await api("/api/audit/decide",{tender_id:id,verdict:v}); done();
+  if(r.remaining===0) toast("<b>Audit complete</b> — revealing both columns","good");
+  refresh();
+}
+async function auditPeek(id){
+  const t=await api("/api/tender/"+encodeURIComponent(id));
+  $("#peek").innerHTML=`<div class="sep"></div>
+    <div style="font:600 16px/1.3 var(--serif)">${esc(t.organisation||"")} · ${inr(t.tender_value_inr)}</div>
+    ${(t.criteria||[]).map(c=>`<div class="cite"><q>${esc(c.snippet)}</q></div>`).join("")}`;
+}
+
+function drawLedger(){
+  const r=S.ledger.rules;
+  if(!r.length){$("#ledger").innerHTML=`<div class="empty">No rules yet. They are written from your decisions.</div>`;return;}
+  $("#ledger").innerHTML=`<table>
+    <tr><th>Rule</th><th>Status</th><th>Only for</th><th>Approved by</th><th>Used</th><th>Refused</th></tr>
+    ${r.map(x=>{const s=x.scope,b=[];
+      if(s.criterion_kinds)b.push(s.criterion_kinds.join("/"));
+      if(s.client_types)b.push(s.client_types.join("/"));
+      if(s.value_ratio_min!=null)b.push("≥"+s.value_ratio_min.toFixed(2));
+      return `<tr>
+        <td><div style="font:15px/1.45 var(--serif)">${esc(x.stated)}</div>
+            <div class="mono" style="font-size:11.5px;color:var(--muted);margin-top:4px">${esc(x.rule_id)} · from ${esc(x.taught_by_case)}</div></td>
+        <td><span class="pill ${x.status==="approved"?"ELIGIBLE":x.status==="rejected"?"NOT_ELIGIBLE":"neutral"}">${esc(x.status)}</span></td>
+        <td style="font-size:13px">${esc(b.join(" · "))||"<span class='warn'>unconstrained</span>"}</td>
+        <td style="font-size:13px">${esc(x.approved_by||"—")}</td>
+        <td class="mono">${x.times_applied}</td><td class="mono">${x.out_of_scope_attempts}</td></tr>`;}).join("")}
+  </table>`;
+}
+
+function drawTenders(){
+  const t=S.tenders;
+  if(!t.length){$("#tenders").innerHTML=`<div class="empty">Run a batch.</div>`;return;}
+  $("#tenders").innerHTML=`<table>
+    <tr><th>Reference</th><th>Batch</th><th>Issuing body</th><th>Decision</th><th>Settled by</th><th></th></tr>
+    ${t.map(x=>`<tr><td class="mono">${esc(x.tender_id)}</td><td class="mono">${x.batch}</td>
+      <td style="font-size:13px">${esc(x.organisation)}</td>
+      <td><span class="pill ${esc(x.disposition)}">${esc(x.disposition)}</span></td>
+      <td class="mono" style="font-size:12.5px">${esc(x.settled_by_rule||"—")}</td>
+      <td><button class="sm ghost" onclick="openT('${esc(x.tender_id)}')">Open</button></td></tr>`).join("")}
+  </table>`;
+}
+async function openT(id){
+  const t=await api("/api/tender/"+encodeURIComponent(id));
+  const checks=Object.fromEntries((t.checks||[]).map(c=>[c.id,c]));
+  $("#tdetail").innerHTML=`<div class="card pad" style="margin-top:18px">
+    <div class="flex"><div class="grow"><div class="mono" style="font-size:13px">${esc(t.tender_id)}</div>
+      <div style="font:600 18px/1.3 var(--serif);margin-top:3px">${esc(t.organisation||"")}</div></div>
+      <span class="pill ${esc(t.disposition)}">${esc(t.disposition)}</span></div>
+    ${t.model?`<div class="mono" style="font-size:11.5px;color:var(--muted);margin-top:8px">read by ${esc(t.model)}</div>`:""}
+    <div class="sep"></div>
+    ${(t.criteria||[]).map(c=>{const ch=checks[c.id]||{};
+      return `<div class="cite"><div style="margin-bottom:5px">
+        <span class="mono" style="font-size:11.5px">${esc(c.id)} · ${esc(c.kind)}</span>
+        ${ch.outcome?`<span class="pill ${ch.outcome==="MET"?"ELIGIBLE":ch.outcome==="FAILED"?"NOT_ELIGIBLE":"NEEDS_HUMAN"}" style="margin-left:6px">${esc(ch.outcome)}</span>`:""}</div>
+        <q>${esc(c.snippet)}</q>${ch.reason?`<div class="why">${esc(ch.reason)}</div>`:""}
+        <div class="meta">${esc(c.url)} · read ${esc(c.retrieved_at)}</div></div>`;}).join("")}
+    ${(t.scope_log||[]).length?`<details><summary>scope guard log</summary>
+      <pre class="block">${t.scope_log.map(l=>esc(l.rule_id+": "+l.reason)).join("\n")}</pre></details>`:""}
+  </div>`;
+  $("#tdetail").scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+
+$("#run").onclick=async()=>{
+  // Jump to Overview so the feed is on screen while the batch runs —
+  // otherwise the most interesting minute happens off camera.
+  $$("nav a").forEach(x=>x.classList.toggle("on",x.dataset.v==="overview"));
+  $$(".view").forEach(v=>v.classList.toggle("on",v.id==="v-overview"));
+  view="overview";
+  $("#run").innerHTML=`<span class="spinner"></span>Starting…`;
+  $("#run").disabled=true;
+  await api("/api/run",{});
+  toast("Batch started — notices appear below as they are decided");
+  refresh();
+};
+refresh();
+</script>
+</body>
+</html>
