@@ -9,6 +9,8 @@ direction that costs money.
 Built for Homingo Hack Days, Automation track. Python 3.11+, zero
 third-party dependencies, **174 tests**.
 
+Demo Video Link: https://youtu.be/GgKvuyYBkB0
+
 ---
 
 ## The headline
